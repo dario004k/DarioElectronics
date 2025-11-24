@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dario Electronics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Navbar-->
+    <header>
+        <h1 id="logo" class="navbar"><img src="/logo.jpg" width="75px"></h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#store">Store</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <!--Hero Section-->
+     <section id="home" class="hero">
+        <div class="hero-text">
+            <h2>The Home Of Technology</h2>
+            <p>Newest techs, good prices, good service and trusted by our clients.</p>
+        </div>
+     </section>
+
+     <!--About Section-->
+     <section id="about" class="about">
+        <img src="/AboutImg.jpg" alt="shop interior">
+        <div class="about-text">
+            <h3>Welcome to Dario Electronics</h3>
+            <p>Located in center of Tirana, Dario Electronics delivers quality tech and accessories you can trust. We focus on affordable products, fast service, and simple solutions for your everyday needs.</p>
+        </div>
+     </section>
+
+      <!-- Store -->
+<section id="store" class="carousel-section">
+  <h3>Store</h3>
+  <div class="carousel-track">
+    <div class="carousel">
+      <!-- One full set -->
+      <div class="card">
+        <img src="/Laptop.jpg" alt="">
+        <h4>Lenovo ThinkPad X9‑14 Aura Edition</h4>
+      </div>
+      <div class="card">
+        <img src="/gaming laptop.jpeg" alt="">
+        <h4>Acer Predator Helios Neo 16 AI</h4>
+      </div>
+      <div class="card">
+        <img src="/phone.jpeg" alt="">
+        <h4>Asus Zenfone 12 Ultra</h4>
+      </div>
+      <div class="card">
+        <img src="/iphone 17.jpeg" alt="">
+        <h4>Iphone 17 Pro Max</h4>
+      </div>
+      <div class="card">
+        <img src="/IpadPro.jpeg" alt="">
+        <h4>iPad Pro</h4>
+      </div>
+
+      <!-- Duplicate set for infinite loop -->
+      <div class="card">
+        <img src="/Laptop.jpg" alt="">
+        <h4>Lenovo ThinkPad X9‑14 Aura Edition</h4>
+      </div>
+      <div class="card">
+        <img src="/gaming laptop.jpeg" alt="">
+        <h4>Acer Predator Helios Neo 16 AI</h4>
+      </div>
+      <div class="card">
+        <img src="/phone.jpeg" alt="">
+        <h4>Asus Zenfone 12 Ultra</h4>
+      </div>
+      <div class="card">
+        <img src="/iphone 17.jpeg" alt="">
+        <h4>Iphone 17 Pro Max</h4>
+      </div>
+      <div class="card">
+        <img src="/IpadPro.jpeg" alt="">
+        <h4>iPad Pro</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Order-->
+<section id="order" class="order">
+  <h2>Order Now</h2>
+
+  <form id="orderForm">
+    <label for="product">Product</label>
+    <input type="text" id="product" required>
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone</label>
+    <input type="text" id="phone" required>
+
+    <label for="address">Address</label>
+    <textarea id="address" required></textarea>
+
+    <button type="submit">Place Order</button>
+  </form>
+</section>
+
+ <!--Contact section-->
+     <section id="contact" class="contact">
+     <h4>Email: <span>dariokaceli3@gmail.com</span></h4>
+     <h4>Tel: <span>068 80 28 533</span></h4>
+     </section>
+     
+     <footer class="footer">
+       <p> © <span id="year">2026</span> Dario Electronics</p>
+     </footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+     <script src="script.js"></script>
+</body>
+</html>
